@@ -16,6 +16,7 @@ The goal of edugate is to use all these useful features to provide an effective 
 
 3- sign in with your email and password.
 
+![](https://github.com/hayatlife/Software-Development/blob/main/edu3.png)
 4-And here it is!!
-
+![](https://github.com/hayatlife/Software-Development/blob/main/edu4.png)
 
